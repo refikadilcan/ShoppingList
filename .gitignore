@@ -1,0 +1,28 @@
+# macOS
+.DS_Store
+
+# Xcode
+## Build generated
+build/
+DerivedData/
+*.app
+
+## User-specific Xcode settings
+xcuserdata/
+*.xcuserstate
+*.xcuserdatad
+
+## Various Xcode/SwiftPM artifacts
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+## Swift Package Manager
+.build/
+.swiftpm/
+
+## Playgrounds
+timeline.xctimeline
+playground.xcworkspace
